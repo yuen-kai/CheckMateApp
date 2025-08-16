@@ -1,15 +1,15 @@
 {
   "expo": {
     "name": "CheckMate",
-    "slug": "CheckMate",
+    "slug": "checkmate",
     "version": "2.3.0",
     "orientation": "portrait",
-    "icon": "./assets/Icon.png",
+    "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
     "splash": {
-      "image": "./assets/SplashScreen.png",
+      "image": "./assets/splash.png",
       "resizeMode": "contain",
-      "backgroundColor": "#6a99e6"
+      "backgroundColor": "#ffffff"
     },
     "updates": {
       "fallbackToCacheTimeout": 0,
@@ -19,8 +19,8 @@
       "**/*"
     ],
     "ios": {
-      "supportsTablet": false,
-      "bundleIdentifier": "com.yuenkai.CheckMate",
+      "supportsTablet": true,
+      "bundleIdentifier": "com.checkmateapp",
       "buildNumber": "2.3.0",
       "infoPlist": {
         "NSRemindersUsageDescription": "This app reads events from the device's calendar and adds them into the user's schedule in the app."
@@ -28,27 +28,34 @@
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/AdaptiveIcon.png",
-        "backgroundColor": "#6a99e6"
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
       },
       "googleServicesFile": "./google-services.json",
-      "icon": "./assets/Icon.png",
+      "icon": "./assets/icon.png",
       "softwareKeyboardLayoutMode": "pan",
-      "package": "com.yuenkai.CheckMate",
+      "package": "com.checkmateapp",
       "versionCode": 12
     },
     "web": {
       "favicon": "./assets/favicon.png"
     },
     "plugins": [
+      "expo-router",
       [
         "expo-notifications",
         {
-          "icon": "./assets/NotificationIcon.png",
-          "color": "#6a99e6"
+          "icon": "./assets/notification-icon.png",
+          "color": "#ffffff"
         }
-      ]
+      ],
+      "expo-calendar"
     ],
+    "scheme": "checkmate",
+    "experiments": {
+      "typedRoutes": true,
+      "tsconfigPaths": true
+    },
     "runtimeVersion": {
       "policy": "sdkVersion"
     },
